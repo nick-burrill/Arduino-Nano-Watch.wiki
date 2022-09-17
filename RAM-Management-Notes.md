@@ -1,4 +1,5 @@
 # The Chip Shortage Hit Close to Home
+We unfortunately have our mighty ATMEGA328P at it's wits end with only 160b of memory free.
 ### Resources for learning:
 * [AVR Memory Areas and Using maloc()](https://www.nongnu.org/avr-libc/user-manual/malloc.html)
 * [Tips for Reducing Memory Usage](https://web-engineering.info/node/30)
